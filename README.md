@@ -6,6 +6,7 @@ Using typst, a typst template to imitate the look of latex, inkscape for figures
 
 #### Proposition 1:
 
+```
 university/
     semester-1/
     semester-2/
@@ -16,9 +17,11 @@ university/
             skript.pdf
             skript.typ
     current-course/
+```
         
 #### Proposition 2:
 
+```
 university/
     shared/
         template.typ
@@ -30,6 +33,7 @@ university/
         skript.pdf
         skript.typ
     current-course/ 
+```
 
 Proposition 2 has a shallower file structure, which I prefer. The current course feature would be nicer here since it's a bit more difficult to navigate a single folder with all courses.
 
