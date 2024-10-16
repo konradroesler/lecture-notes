@@ -47,4 +47,19 @@ The template and some core styling utilities can probably be shared between cour
 
 Proposition 1:
 
+```
+course-1/
+    info.yaml
+    figures/
+    utils/
+        utils.pdf
+        utils.typ
+    skript.pdf
+    skript.typ
+```
 
+Selfexplanatory
+
+## Current Course
+
+The ```current-course/``` directory should be a symbol link to the current course.
