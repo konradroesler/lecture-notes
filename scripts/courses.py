@@ -1,7 +1,7 @@
 #!/urs/bin/python3
 import yaml
 
-from .constants import ROOT, CURRENT_COURSE_ROOT, CURRENT_COURSE_SYMLINK, CURRENT_COURSE_WATCH_FILE
+from constants import ROOT, CURRENT_COURSE_ROOT, CURRENT_COURSE_SYMLINK, CURRENT_COURSE_WATCH_FILE
 
 class Course():
     def __init__(self, path):
