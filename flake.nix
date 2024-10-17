@@ -16,12 +16,32 @@
       pkgs = import nixpkgs {
         inherit system;
       };
+			pythonPackages = pkgs.python311Packages;
     in
       pkgs.mkShell {
-        packages = with pkgs; [
-					python3
+				name = "impurePythonEnv";
+				venvDir = "./.venv";
+        buildInputs = [
+					# Prerequisites, like python itself, venv 
+					pythonPackages.python
+					# For init magic
+					pythonPackages.venvShellHook
+
+					# Packages we want
+					pythonPackages.pyyaml
         ];
 				
+				postVenvCreation = ''
+					unset SOURCE_DATE_EPOCH
+					pip install -r requirements.txt
+				'';
+
+				# This is optional and can be left out to run pip manually.
+				postShellHook = ''
+					# allow pip to install wheels
+					unset SOURCE_DATE_EPOCH
+				'';
+
 				shellHook = ''
 					exec zsh
 				'';
