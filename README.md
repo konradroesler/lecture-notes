@@ -63,3 +63,7 @@ Selfexplanatory
 ## Current Course
 
 The ```current-course/``` directory should be a symbol link to the current course.
+
+# Typst Web vs Local
+
+The big advantages of tyspt web are collaboration and live preview. Collaboration on local devices seems to be limited to the paid program. The live preview however can be imitated using zathura as the pdf viewer. I'll reconfigure some of my setup to make this as aesthetic as possible.
